@@ -48,3 +48,4 @@
 .shop-page .shop-doc > p + p { margin-top: .75em; }
 .shop-page .shop-foot a { text-decoration: none; }
 .shop-page .shop-foot a:hover { color: var(--brass); text-decoration: underline; }
+.shop-foot .footer-maker { justify-content: center; }
